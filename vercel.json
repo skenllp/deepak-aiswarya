@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/assets/og-image.jpg",
+      "source": "/(assets/og-image.jpg|og.jpg)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
     },
     {
