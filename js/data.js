@@ -34,6 +34,7 @@
     weddingVenue: 'Cosmos Club',
     weddingAddress: 'Chalakudy',
     weddingAddressLines: ['Cosmos Club', 'Chalakudy'],
+    cosmosReceptionTime: '6:00 PM Onwards',
 
     receptionDate: '26 December 2026',
     receptionTime: '11:30 AM Onwards',
