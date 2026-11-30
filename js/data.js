@@ -60,7 +60,7 @@
     sharingHappiness: 'Aythihya E.S.',
 
     /* Google Maps links */
-    weddingMap: 'https://www.google.com/maps/search/?api=1&query=Cosmos+Club+Chalakudy',
+    weddingMap: 'https://maps.app.goo.gl/ERL18sbiLucvGiU36?g_st=aw',
     receptionMap: 'https://www.google.com/maps/search/?api=1&query=Crescent+Convention+Centre+Chalakudy',
     thalikettuMap: 'https://www.google.com/maps/search/?api=1&query=Sree+Krishna+Temple+Guruvayoor'
   };
